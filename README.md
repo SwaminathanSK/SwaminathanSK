@@ -1,4 +1,4 @@
- 👋 Hi, I’m Sathya (I used to go by S K Swaminathan, which is still my official name. Hopefully I'll change it soon to Sathya as well).
+ 👋 Hi, I’m Sathya (I used to go by S K Swaminathan, which is still my official name.).
 - 👀 I’m interested in Reinforcement Learning and Robotics
 - 🌱 I’m currently at the Indian Institute of Technology Kharagpur, Department of Computer Science and Engineering
 - 📫 How to reach me :
